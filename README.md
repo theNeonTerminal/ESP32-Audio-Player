@@ -66,6 +66,7 @@ An ESP32 (my favourite microcontroller) based music player - similar to an iPod,
 | SPI SD Card Reader | 1 | To read the SD Card |
 | Professional PCB | 1 | To house the electronics |
 | OLED SSD1306 | 1 | To display some stats about the song |
+| TP 4056 | 1 | To charge the battery |
 | Mechanical switches | 3 | For audio controls |
 | Battery | 1 | To power the device |
 | Professional PCB | 1 | To house the electronics |
