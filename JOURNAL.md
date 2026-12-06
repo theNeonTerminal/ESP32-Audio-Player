@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 1 | 17h | 7 |
+| Week 3 | Tier 1 | 12h | 7 |
 
 ## Contents
 
@@ -40,14 +40,14 @@ Since theres only code for now Ill only attach random screenshots i take in code
 
 ### 2026-10-20: Finally completed the function to read only `.wav` and `.mp3` files from the given SD card by looking online at what other people did, took a little longer than expected
 
-**2h**
+**1h** _(2h logged, adjusted by a reviewer)_
 
 Finally completed the function to read only `.wav` and `.mp3` files from the given SD card by looking online at what other people did, took a little longer than expected
 Now I will move to checking how to make the amplifier work and move on to the main project part
 
 Had some difficulties to filer the SD card read function provided in SD card example code, since it does not check for any extension, a (not so) quick google search and helped to fix this issue
 
-FUTURE NOTE: I did not get much time after completing the project to implement the menu, so Ill leave the part commented, so i can later implement a "Select Song" menu
+FUTURE NOTE: I did not get much time after completing the project to implement the menu, so Ill leave the part commented, so i can later implement a "Select Song" menu 
 
 ![image](https://halflife.hackclub-assets.com/sessions/Sg2YTK32CyhyRAQxm5AUnJ98fO1aU3hg/a8270e3db9fb8e69c11fccdb6cb82170f4aec861a9eaac6ccf1783c6cde0b80e.png)
 
@@ -55,7 +55,7 @@ FUTURE NOTE: I did not get much time after completing the project to implement t
 
 ### 2026-10-20: Managed to get the max98357a amplifier working via code, now I can will start with the main part of the program - handling button presses, managing SD card audio and then go to PCB.
 
-**3h**
+**1h** _(3h logged, adjusted by a reviewer)_
 
 Managed to get the max98357a amplifier working via code, now I can will start with the main part of the program - handling button presses, managing SD card audio and then go to PCB.
 Used a bare minimum I2S driver, had to do a lot of work to make it work for the 1st time, but now I will search for a library that already does most of the hardwork
@@ -68,7 +68,7 @@ Used a bare minimum I2S driver, had to do a lot of work to make it work for the 
 
 ### 2026-10-21: ![image](https://halflife.hackclub-assets.com/sessions/Sg2YTK32CyhyRAQxm5AUnJ98fO1aU3hg/f89cd8a98c301ae1f47296ff8896e818f0bfc46355d2381b445d29ef07fdfeba.png)
 
-**3h**
+**1h** _(3h logged, adjusted by a reviewer)_
 
 ![image](https://halflife.hackclub-assets.com/sessions/Sg2YTK32CyhyRAQxm5AUnJ98fO1aU3hg/f89cd8a98c301ae1f47296ff8896e818f0bfc46355d2381b445d29ef07fdfeba.png)
 
@@ -76,9 +76,9 @@ Used a bare minimum I2S driver, had to do a lot of work to make it work for the 
 
 ![image](https://halflife.hackclub-assets.com/sessions/Sg2YTK32CyhyRAQxm5AUnJ98fO1aU3hg/203ef690d97639437d4668803a14e102a9090ce12af48891de4003bb70c0d920.png)
 
-Mostly Completed the firmware part - everything is working together, OLED shows currently playing song, amplifier/speaker also works properly along with SD card reading
+Mostly Completed the firmware part - everything is working together, OLED shows currently playing song, amplifier/speaker also works properly along with SD card reading 
 
-Used the arduino-audio-tools library on github, a real lifesaver, else I had to spent an additions 4-5 hours in an attempt to implement this feature (reading from sd card and playing it in speaker via I2S)
+Used the arduino-audio-tools library on github, a real lifesaver, else I had to spent an additions 4-5 hours in an attempt to implement this feature (reading from sd card and playing it in speaker via I2S) 
 
 Now I will move on the building the PCB and the project will be completed
 
@@ -96,6 +96,8 @@ Things to do before submitting: proper README and some finishing touches to OLED
 
 ![image](https://halflife.hackclub-assets.com/sessions/Sg2YTK32CyhyRAQxm5AUnJ98fO1aU3hg/764a5ef334478e47be34f46a89627eac1c6c30d6caf2907d824a14b5d0eb9a50.png)
 
+
+
 ![image](https://halflife.hackclub-assets.com/sessions/Sg2YTK32CyhyRAQxm5AUnJ98fO1aU3hg/812582b43b54130110021e500e87dfe054e2d514e87548f921043044bb99c6ab.png)
 
 ### 2026-10-24: ![footprint](https://halflife.hackclub-assets.com/sessions/Sg2YTK32CyhyRAQxm5AUnJ98fO1aU3hg/bd7812a56c013f460c673f4962379be4e923ec606004bc5719991aabecfd2774.png)
@@ -104,7 +106,7 @@ Things to do before submitting: proper README and some finishing touches to OLED
 
 ![footprint](https://halflife.hackclub-assets.com/sessions/Sg2YTK32CyhyRAQxm5AUnJ98fO1aU3hg/bd7812a56c013f460c673f4962379be4e923ec606004bc5719991aabecfd2774.png)
 
-Added READE.md and Made some changes to the PCB - added a PCM5102a to replace the original Max98357a amplifer - which runs a speaker, not the best for this project and the headphone jack is far more practical
+Added READE.md and Made some changes to the PCB - added a PCM5102a to replace the original Max98357a amplifer - which runs a speaker, not the best for this project and the headphone jack is far more practical 
 
 ![3d2](https://halflife.hackclub-assets.com/sessions/Sg2YTK32CyhyRAQxm5AUnJ98fO1aU3hg/885502cdd4f9f48a485d019f536a6f172550a1b3dfe4c8e832e9caa3f02d9e25.png)
 
