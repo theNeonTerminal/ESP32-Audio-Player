@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 2 | 15h | 8 |
+| Week 3 | Tier 2 | 14h | 8 |
 
 ## Contents
 
@@ -27,7 +27,7 @@
 
 ### 2026-10-20: ![image](https://halflife.hackclub-assets.com/sessions/Sg2YTK32CyhyRAQxm5AUnJ98fO1aU3hg/81b0a2d1f13dc2671c46f2415e1bb5f2c2c303719036f8986b21edd16ee63204.png)
 
-**2h**
+**1h** _(2h logged, adjusted by a reviewer)_
 
 ![image](https://halflife.hackclub-assets.com/sessions/Sg2YTK32CyhyRAQxm5AUnJ98fO1aU3hg/81b0a2d1f13dc2671c46f2415e1bb5f2c2c303719036f8986b21edd16ee63204.png)
 
